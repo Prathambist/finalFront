@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import axios from "axios";
 import Navbar from "../components/Navbar";
 
-const API = axios.create({ baseURL: "http://127.0.0.1:8000" });
+const API = axios.create({ baseURL: import.meta.env.VITE_API_URL });
 
 const CROPS = ["Rice", "Wheat", "Maize", "Potato", "Cotton", "Sugarcane", "Tomato"];
 const CROP_ICONS = { Rice: "🌾", Wheat: "🌿", Maize: "🌽", Potato: "🥔", Cotton: "☁️", Sugarcane: "🎋", Tomato: "🍅" };
